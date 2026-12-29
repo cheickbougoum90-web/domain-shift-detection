@@ -1,0 +1,2 @@
+# Dépendance supplémentaire du niveau 2 (modèle RF-DETR). Facultative : sans elle, ce modèle est simplement ignoré.
+rfdetr

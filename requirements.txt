@@ -1,0 +1,12 @@
+# Installer PyTorch AVANT ce fichier sur un PC avec GPU NVIDIA (voir README) ; Colab et Kaggle l'ont déjà.
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.3
+numpy
+opencv-python
+pycocotools
+matplotlib
+pillow
+PyYAML
+python-docx
+ijson

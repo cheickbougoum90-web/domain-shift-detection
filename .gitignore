@@ -1,0 +1,11 @@
+*.pt
+*.pth
+*.onnx
+__pycache__/
+.venv/
+data/
+datasets/
+runs/
+.env
+outputs/
+*.zip

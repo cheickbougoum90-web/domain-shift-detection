@@ -1,0 +1,2 @@
+# Interface de démonstration (python demo/app.py)
+gradio>=4.44

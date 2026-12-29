@@ -1,0 +1,21 @@
+ensemble,source,condition,severite,P(clair),P(nuit),P(pluie),P(brouillard)
+kitti clair,kitti,clair,0,0.959,0.03,0.008,0.003
+kitti brouillard sév. 1,kitti,brouillard,1,0.961,0.024,0.01,0.005
+kitti brouillard sév. 2,kitti,brouillard,2,0.959,0.02,0.013,0.008
+kitti brouillard sév. 3,kitti,brouillard,3,0.954,0.015,0.017,0.014
+kitti brouillard sév. 4,kitti,brouillard,4,0.933,0.012,0.023,0.032
+kitti brouillard sév. 5,kitti,brouillard,5,0.879,0.013,0.032,0.077
+kitti pluie sév. 1,kitti,pluie,1,0.769,0.006,0.222,0.003
+kitti pluie sév. 2,kitti,pluie,2,0.398,0.002,0.599,0.002
+kitti pluie sév. 3,kitti,pluie,3,0.22,0.001,0.779,0.001
+kitti pluie sév. 4,kitti,pluie,4,0.153,0.0,0.846,0.001
+kitti pluie sév. 5,kitti,pluie,5,0.077,0.0,0.922,0.001
+kitti nuit sév. 1,kitti,nuit,1,0.932,0.042,0.022,0.005
+kitti nuit sév. 2,kitti,nuit,2,0.897,0.062,0.035,0.006
+kitti nuit sév. 3,kitti,nuit,3,0.825,0.125,0.042,0.008
+kitti nuit sév. 4,kitti,nuit,4,0.684,0.26,0.046,0.01
+kitti nuit sév. 5,kitti,nuit,5,0.453,0.488,0.045,0.014
+reel clair,reel,clair,0,0.918,0.028,0.047,0.007
+reel nuit,reel,nuit,0,0.012,0.944,0.039,0.004
+reel pluie,reel,pluie,0,0.275,0.023,0.684,0.018
+reel brouillard,reel,brouillard,0,0.159,0.431,0.221,0.189
